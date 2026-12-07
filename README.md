@@ -69,7 +69,8 @@
 
 ## 📰 Writing
 
-<!-- BLOG-POST-LIST:START -->- 🚀 **How DRM Secures Online Education: Behind the Scenes of Video Streaming on PW Live &amp; PenPencil**- 🚀 **How Smart Traffic Systems Are Revolutionizing Urban Mobility**<!-- BLOG-POST-LIST:END -->
+- 📝 [How DRM Secures Online Education: Behind the Scenes of Video Streaming on PW Live & PenPencil](https://medium.com/@arghyadevs/how-drm-secures-online-education-behind-the-scenes-of-video-streaming-on-pw-live-penpencil-bd9be0f92fa3)
+- 📝 [How Smart Traffic Systems Are Revolutionizing Urban Mobility](https://medium.com/@arghyadevs/how-smart-traffic-systems-are-revolutionizing-urban-mobility-71648efed0b9)
 
 ---
 
